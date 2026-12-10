@@ -1,6 +1,6 @@
 # Known issues
 
-These are the known issues in Nintimer 1.0.3 (public beta), and the environments where it has been tested.
+These are the known issues in Nintimer 1.0.5 (public beta), and the environments where it has been tested.
 
 If you notice anything, let us know through the [support contact](https://poola-vii.github.io/nintimer/support.en.html). We'll add what we learn to this page.
 
